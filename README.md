@@ -46,6 +46,6 @@ Recommended: set the document root so `index.html` is the homepage and paths lik
 
 - Public contact address is info@acadiacanineacademy.com (contact page and footer). Inquiry forms deliver to acadiacanineacademy@gmail.com via the mailto in `js/main.js` and the contact form action. Do not list a personal Gmail, and do not send forms to ryan@acadiacanineacademy.com or info@.
 - Social: Facebook, Instagram, YouTube, X. See `../SOCIAL_LINKS.md`.
-- Programs are **Coming Soon**; no session prices are posted. Walk-in consultations welcome; in-home sessions anywhere in the Municipality of Clare (farther by request).
+- Puppy Foundations, Functional Obedience, Advanced Obedience and the Monday to Sunday Board and Train Bootcamp are available. Behaviour Modification is still marked Coming Soon. No session prices are posted. Contact us for pricing. Walk-in consultations welcome; in-home sessions anywhere in the Municipality of Clare (farther by request).
 - Choosing "Home visit" on the contact form (or opening `contact.html?program=home-visit`) reveals a required home-visit intake. The answers go into the pre-filled email (subject "Home visit request: <dog>, <community>"), kept under about 1800 characters.
 - Four paperback books by Ryan R. McKenzie, with free preview PDFs. No Apex Protocol.
