@@ -344,6 +344,10 @@ section {
   gap: 1.25rem;
 }
 
+.card-grid.home-programs {
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+}
+
 .card {
   background: var(--bg-card);
   border: 1px solid var(--border);
