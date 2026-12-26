@@ -1848,6 +1848,23 @@ h3, h4 { font-family: var(--font-display); font-weight: 800; letter-spacing: 0; 
 .hero .lead { font-size: 1.125rem; line-height: 1.5; color: #c9d4e2; max-width: 40rem; }
 .hero-actions-top { margin-bottom: 1.4rem; }
 .hero .btn { border-radius: 8px; padding: 0.85rem 1.6rem; font-size: 1.05rem; }
+.hero-actions-top .btn {
+  background: rgba(10, 22, 40, 0.35);
+  color: var(--white);
+  border-color: var(--accent-border);
+  transition: background 0.18s ease, color 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+}
+.hero-actions-top .btn:hover,
+.hero-actions-top .btn:focus-visible {
+  background: var(--accent-strong);
+  color: var(--bg);
+  border-color: var(--accent-strong);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 8px 22px rgba(78, 163, 219, 0.38);
+}
+.hero-actions-top .btn:active {
+  transform: translateY(0) scale(0.99);
+}
 
 /* Leash line divider on navy */
 .leash-divider { height: 100px; background-color: var(--navy-brand); background-repeat: no-repeat; background-position: center; background-size: min(1200px, 92%) auto;
