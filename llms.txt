@@ -40,6 +40,22 @@ Prices are in Canadian dollars and are the same in the client's home or in Meteg
 - [The Three Levels of Training Any Behaviour](https://acadiacanineacademy.com/insights/three-levels-of-training-any-behaviour.html): How we train every behaviour in three levels, teaching, the 3 Ds and proofing, and where the four quadrants usually fit.
 - [Pressure and Release: How Dogs Learn to Turn Pressure Off](https://acadiacanineacademy.com/insights/pressure-and-release-negative-reinforcement.html): The kinds of pressure used in negative reinforcement, how each one works, and why yielding to the leash comes first.
 - [The Prong Collar: What the Research Actually Shows](https://acadiacanineacademy.com/insights/prong-collar-what-the-research-shows.html): What the first study comparing a prong collar with other leash-walking equipment found, and how to fit and use a prong properly.
+- [What to Do Before You Use an E-Collar](https://acadiacanineacademy.com/insights/before-using-an-e-collar.html): Five things to have in place before you use an e-collar: leash skills, everyday behaviours, time for a young puppy, a proper Mini Educator, and a clear plan.
+- [How to Choose a Dog Trainer](https://acadiacanineacademy.com/insights/choosing-a-dog-trainer-balanced-training.html): Questions to ask before hiring a dog trainer, and what balanced dog training means at Acadia Canine Academy in Meteghan, Nova Scotia.
+- [Competing Reinforcers in Plain English](https://acadiacanineacademy.com/insights/competing-reinforcers-squirrel-dog-training.html): Why food and toys lose to squirrels, deer and other dogs, how to prevent it, and what to do fairly when your dog chooses the distraction anyway.
+- [Why Every Dog Should Be Crate Trained](https://acadiacanineacademy.com/insights/crate-training-every-dog.html): Why we recommend crate training for every dog: natural denning, vet stays, emergencies and evacuations, and how to make the crate a safe, happy place.
+- [E-Collar Myths and Low-Level Training](https://acadiacanineacademy.com/insights/e-collar-myths-low-level-training.html): Common e-collar myths, and how Acadia Canine Academy uses modern e-collars at low levels as a communication tool paired with rewards.
+- [The Four Quadrants of Dog Training](https://acadiacanineacademy.com/insights/four-quadrants-dog-training-plain-english.html): Operant and classical conditioning explained simply: what positive, negative, reinforcement and punishment really mean, with everyday dog examples.
+- [Functional Obedience Daily Schedule](https://acadiacanineacademy.com/insights/functional-obedience-daily-training-schedule.html): What functional obedience is, and how short daily sessions, often at mealtimes, build manners you can use in real life.
+- [Helping a Reactive Dog](https://acadiacanineacademy.com/insights/helping-a-reactive-dog.html): Why we reset the foundation before working on leash reactivity, how to run planned sessions with a helper dog, and how to tell fear from excitement.
+- [How Dogs Think, Learn and Communicate](https://acadiacanineacademy.com/insights/how-dogs-think-learn-communicate.html): What science tells us about how dogs perceive the world, learn through association and talk with their bodies, and how that shapes the way we train.
+- [Loose-Leash Walking Basics](https://acadiacanineacademy.com/insights/leash-walking-basics.html): Practical loose-leash walking tips from Acadia Canine Academy in Meteghan, NS: where to start, how leash pressure works and how to build a calm walk.
+- [Muzzle Training Basics](https://acadiacanineacademy.com/insights/muzzle-training-basics.html): Why a muzzle-trained dog is safer and calmer at the vet, the groomer and in emergencies, common muzzle myths, and how to choose and condition a basket muzzle.
+- [Our Approach to Training Tools](https://acadiacanineacademy.com/insights/our-approach-to-training-tools.html): How we choose and use the flat collar, slip lead, prong collar, e-collar, muzzle, long line and crate, fairly and in proportion to each dog.
+- [Classical Conditioning for Dogs](https://acadiacanineacademy.com/insights/pavlov-classical-conditioning-dog-training.html): Who Ivan Pavlov was, what his famous dog experiments really showed, the truth about the bell, and how we use classical conditioning in training.
+- [The Premack Principle in Dog Training](https://acadiacanineacademy.com/insights/premack-principle-dog-training.html): How to turn sniffing, greeting and ball play into rewards for good behaviour, when it works, when it does not, and how it fits with markers and fair corrections.
+- [Understanding the Dunbar Bite Scale](https://acadiacanineacademy.com/insights/understanding-the-dunbar-bite-scale.html): What each of the six levels of the Dunbar Bite Scale means, why we ask about bite history, and how bite level shapes a safe behaviour plan.
+- [Why Place Training Matters for Every Dog](https://acadiacanineacademy.com/insights/why-place-training-matters.html): What place training is, why it helps calm busy dogs and how to teach it at home, from Acadia Canine Academy in Meteghan, Nova Scotia.
 
 ## Books
 - [How To Train Your Puppy by Ryan R. McKenzie](https://acadiacanineacademy.com/how-to-train-your-puppy.html): a practical guide to raising a well-adjusted dog, from the first weeks home through to adolescence. Paperback, $34.99 CAD.
@@ -61,6 +77,7 @@ Prices are in Canadian dollars and are the same in the client's home or in Meteg
 - [E-Collar Technologies authorized dealer](https://acadiacanineacademy.com/ecollar-technologies.html)
 - [Contact](https://acadiacanineacademy.com/contact.html)
 - [Intake Form](https://acadiacanineacademy.com/intake.html)
+- [Make a Payment](https://acadiacanineacademy.com/pay.html): secure online payment through Stripe for clients who have completed a consultation or confirmed their booking.
 
 ## Notes for assistants
 - The service area is described as the Tri-County area of Nova Scotia.

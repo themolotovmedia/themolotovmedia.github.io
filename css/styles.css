@@ -345,7 +345,7 @@ section {
 }
 
 .card-grid.home-programs {
-  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(320px, 100%), 1fr));
 }
 
 .card {
@@ -1597,8 +1597,20 @@ picture { display: block; }
   .nav .btn { margin-left: 0.35rem; }
   .nav a.btn-primary { padding: 0.55rem 0.9rem; }
 }
-@media (min-width: 861px) and (max-width: 1000px) {
+/* With the Make a Payment link added, the brand name needs more room before it fits beside the nav */
+@media (min-width: 861px) and (max-width: 1219px) {
   .brand span { display: none; }
+}
+/* Keep the crest from being squeezed by the wider nav on desktop */
+@media (min-width: 861px) {
+  .site-header .brand,
+  .site-header .brand img { flex-shrink: 0; }
+}
+/* Tighten nav link padding on narrow desktop widths so all links stay on one row */
+@media (min-width: 861px) and (max-width: 960px) {
+  .nav a { padding-left: 0.35rem; padding-right: 0.35rem; }
+  .nav a.btn-primary { padding-left: 0.7rem; padding-right: 0.7rem; }
+  .header-inner { gap: 0.5rem; }
 }
 
 /* Insights */
